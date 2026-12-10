@@ -109,10 +109,11 @@ ERC-721 with level progression, node attachment, and voting rewards multiplier.
 | `upgrade(tokenId)` | Advance level by paying B3TR |
 | `select(tokenId)` | Select token for voting rewards multiplier |
 | `selectFor(address, tokenId)` | Admin selects for user |
-| `attachNode(tokenId, nodeId)` | Attach Stargate NFT for bonus level |
-| `detachNode(tokenId, nodeId)` | Remove attached node |
+| `attachNode(tokenId, nodeId)` | Attach Stargate NFT (free node-based GM upgrades removed by governance; all tiers map to level 1) |
+| `detachNode(tokenId, nodeId)` | Remove attached node (preserves paid B3TR upgrade progress) |
 | `setMaxLevel(level)` | Set maximum upgrade level |
 | `setB3TRtoUpgradeToLevel(costs)` | Define B3TR cost per level |
+| `setNodeToFreeUpgradeLevel(nodeLevel, level)` | Set free GM level per node tier (all set to `1` / Earth) |
 
 | Role | Can |
 |------|-----|

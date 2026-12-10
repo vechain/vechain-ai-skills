@@ -141,18 +141,20 @@ Pending → Active → Succeeded → Queued → Executed → InDevelopment → C
 
 ### GM NFT Levels
 
-| Level | Name | B3TR to Upgrade | Reward Weight |
-|-------|------|----------------|---------------|
-| 1 | Earth | Free (requires governance participation) | -- |
-| 2 | Moon | 5,000 | 1.1 |
-| 3 | Mercury | 12,500 | 1.2 |
-| 4 | Venus | 25,000 | 1.5 |
-| 5 | Mars | 50,000 | 2 |
-| 6 | Jupiter | 125,000 | 2.5 |
-| 7 | Saturn | 250,000 | 3 |
-| 8 | Uranus | 1,250,000 | 5 |
-| 9 | Neptune | 2,500,000 | 10 |
-| 10 | Galaxy | 12,500,000 | 25 |
+Free node-based GM upgrades have been removed by governance (all node tiers map to Level 1 / Earth; attached nodes can be detached anytime without affecting paid B3TR progress). Levels 2–8 are active via B3TR donations with an 8% progressive per-tier ROI bonus, while Levels 9–10 are temporarily soft-locked (`1,000,000,000 B3TR`) pending a future supply-cap proposal:
+
+| Level | Name | Step B3TR to Upgrade | Cumulative B3TR | Reward Weight |
+|-------|------|----------------------|-----------------|---------------|
+| 1 | Earth | Free (requires governance participation) | 0 | -- |
+| 2 | Moon | 5,000 | 5,000 | 1 |
+| 3 | Mercury | 12,500 | 17,500 | 3.7 |
+| 4 | Venus | 25,000 | 42,500 | 9.53 |
+| 5 | Mars | 50,000 | 92,500 | 22.13 |
+| 6 | Jupiter | 80,000 | 172,500 | 43.9 |
+| 7 | Saturn | 130,000 | 302,500 | 82.1 |
+| 8 | Uranus | 210,000 | 512,500 | 148.75 |
+| 9 | Neptune | Soft-locked (1,000,000,000) | -- | -- |
+| 10 | Galaxy | Soft-locked (1,000,000,000) | -- | -- |
 
 ### Upgradeable Governance Parameters
 
